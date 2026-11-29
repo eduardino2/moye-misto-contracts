@@ -150,6 +150,10 @@
         "share_url": { "$ref": "common.schema.json#/$defs/url" },
         "updated_at": { "$ref": "common.schema.json#/$defs/timestamp" },
         "generated_at": { "$ref": "common.schema.json#/$defs/timestamp" },
+        "master": {
+          "description": "З версії 0.3.0 (спека 168-private-masters): блок приватного майстра; null — місце не є профілем майстра. Необов'язкове, доки не стоїть тег v0.3.0 (WORKFLOW §4).",
+          "anyOf": [{ "$ref": "068-private-masters.schema.json#/$defs/master" }, { "type": "null" }]
+        },
         "rating": {
           "description": "Публічний рейтинг із 093-ratings: середнє видно від 5 оцінок; у не-партнерів count дорівнює 0.",
           "type": "object",

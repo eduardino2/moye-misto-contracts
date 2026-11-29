@@ -56,6 +56,17 @@
   "share_url": "https://moyemisto.example/p/a0000000-0000-4000-8000-000000000042",
   "updated_at": "2026-11-02T12:00:00Z",
   "generated_at": "2026-11-10T09:00:00Z",
+  "master": {
+    "verified": false,
+    "verified_at": null,
+    "works_at_home": true,
+    "home_visit": true,
+    "services": [
+      { "title": "Манікюр", "price_from": 400, "duration_min": 90 },
+      { "title": "Педикюр", "price_from": 500, "duration_min": 120 }
+    ],
+    "profile_updated_at": "2026-11-02T12:00:00Z"
+  },
   "rating": { "average": null, "count": 0 },
   "loyalty": null
 }
