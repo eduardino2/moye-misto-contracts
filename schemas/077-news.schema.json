@@ -21,7 +21,13 @@
         "title": { "type": "string", "minLength": 1 },
         "summary": { "type": ["string", "null"], "maxLength": 300 },
         "image": { "description": "У 0.4.0 завжди null: фото новин з'явиться окремою спекою як зміна MINOR.", "type": "null" },
-        "source": { "$ref": "#/$defs/news_source" },
+        "source": {
+          "description": "Джерело новини; null — джерело не вказане або видалене (картка без підпису джерела).",
+          "anyOf": [
+            { "$ref": "#/$defs/news_source" },
+            { "type": "null" }
+          ]
+        },
         "published_at": { "$ref": "common.schema.json#/$defs/timestamp" },
         "is_important": { "type": "boolean" },
         "url": { "$ref": "common.schema.json#/$defs/url" }

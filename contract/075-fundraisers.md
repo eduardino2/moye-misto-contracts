@@ -38,7 +38,7 @@
 | `organizer.name` | Назва фонду чи організації або ім'я волонтера |
 | `organizer.kind` | Тип організатора: `foundation` (благодійний фонд), `ngo` (громадська організація), `volunteer` (волонтер) |
 | `organizer.registration_code` | Код ЄДРПОУ (8 цифр) для `foundation` і `ngo`; `null` для `volunteer` |
-| `organizer.verified_at` | Дата перевірки організатора |
+| `organizer.verified_at` | Дата перевірки організатора; `null` — ще не перевірений (типово для волонтера) |
 | `goal_text` | На що збирають, одним реченням |
 | `amount_goal`, `amount_collected` | Цілі гривні або `null`, якщо організатор не дає даних |
 | `progress_updated_at` | Коли оновлювали зібрану суму, або `null` |
