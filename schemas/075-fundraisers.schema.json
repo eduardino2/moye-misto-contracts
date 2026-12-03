@@ -19,7 +19,13 @@
             "name": { "type": "string", "minLength": 1 },
             "kind": { "enum": ["foundation", "ngo", "volunteer"] },
             "registration_code": { "type": ["string", "null"], "pattern": "^\\d{8}$" },
-            "verified_at": { "$ref": "common.schema.json#/$defs/local_date" }
+            "verified_at": {
+            "description": "Дата перевірки; null — організатор ще не перевірений (типово для волонтера).",
+            "anyOf": [
+              { "$ref": "common.schema.json#/$defs/local_date" },
+              { "type": "null" }
+            ]
+          }
           }
         },
         "goal_text": { "type": "string", "minLength": 1 },
